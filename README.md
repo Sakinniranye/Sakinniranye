@@ -18,16 +18,6 @@ I'm a software engineer focused on building reliable, scalable, cloud-native app
 
 Currently pursuing AWS Solutions Architect – Associate.
 
-## Featured Projects
-
-### [Real-Time Chat Application](https://github.com/Sakinniranye/RealTimeChat-clone)
-
-Real-time messaging application using WebSockets, Node.js, React and JWT authentication.
-
-### [Task Management System](https://github.com/Sakinniranye/CS348-project)
-
-Full-stack application featuring REST APIs, MongoDB and dynamic task management.
-
 ## Areas of Interest
 
 - Cloud architecture and system design
